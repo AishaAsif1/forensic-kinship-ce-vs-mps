@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+
+# Pytest
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Course folders / other students' submissions / duplicate data
+cng465-fall-2025-2026-semester-project-phase2of2-group-1/
+data/
+semester-project/
+
+# Research / genotype datasets - keep private unless redistribution is confirmed
+*.xlsx
+*.ods

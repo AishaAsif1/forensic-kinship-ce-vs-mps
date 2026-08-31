@@ -1,0 +1,43 @@
+relationship                        | k_0                | k_1                    | k_2
+identical_twins                     | 0                  | 0                      | 1                  
+full_siblings                       | Fraction( 1, 4 )   | Fraction( 1,  2 * 2 )  | Fraction( 1, 4 )   
+                                    |                    |                        |
+parent_child                        | 0                  | Fraction( 1,  2 )      | 0 
+                                    |                    |                        |
+mother_daughter                     | 0                  | Fraction( 1,  2 )      | 0 
+mother_son                          | 0                  | Fraction( 1,  2 )      | 0 
+father_daughter                     | 0                  | Fraction( 1,  2 )      | 0 
+father_son                          | 0                  | Fraction( 1,  2 )      | 0 
+                                    |                    |                        |
+double_first_cousins                | Fraction( 9, 16 )  | Fraction( 3,  8 * 2 )  | Fraction( 1, 16 )  
+half_siblings                       | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+                                    |                    |                        |
+grandparent_grandchild              | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+                                    |                    |                        |
+grandmother_granddaughter           | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+grandmother_grandson                | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+grandfather_granddaughter           | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+grandfather_grandson                | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+                                    |                    |                        |
+uncle_nephew                        | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+uncle_niece                         | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+aunt_nephew                         | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+aunt_niece                          | Fraction( 1, 2 )   | Fraction( 1,  2 * 2 )  | 0                  
+                                    |                    |                        |
+first_cousins                       | Fraction( 3, 4 )   | Fraction( 1,  4 * 2 )  | 0                  
+second_cousins                      | Fraction( 15, 16 ) | Fraction( 1, 16 * 2 )  | 0                  
+third_cousins                       | Fraction( 63, 64 ) | Fraction( 1, 64 * 2)   | 0                  
+                                    |                    |                        |
+greatgrandparent_greatgrandchild    | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+                                    |                    |                        |
+greatgrandmother_greatgranddaughter | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greatgrandmother_greatgrandson      | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greatgrandfather_greatgranddaughter | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greatgrandfather_greatgrandson      | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+                                    |                    |                        |
+greatuncle_greatnephew              | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greatuncle_greatniece               | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greataunt_greatnephew               | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+greataunt_greatniece                | Fraction( 3, 4 )   | Fraction( 1, 4 * 2 )   | 0                 
+                                    |                    |                        |
+unrelated                           | 1                  | 0                      | 0                  
